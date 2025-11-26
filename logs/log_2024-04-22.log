@@ -1,0 +1,33 @@
+2024-04-22 01:46:34 PM - __main__ - INFO: Starting the program
+2024-04-23 11:38:57 AM - __main__ - INFO: Starting the program
+2024-04-23 11:40:24 AM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 11:40:24 AM - __main__ - INFO: Nothing to do at 2024-04-23 11:40:24.519720
+2024-04-23 11:45:25 AM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 11:45:25 AM - __main__ - INFO: Nothing to do at 2024-04-23 11:45:25.798131
+2024-04-23 11:50:26 AM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 11:50:27 AM - __main__ - INFO: Nothing to do at 2024-04-23 11:50:27.005030
+2024-04-23 11:55:28 AM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 11:55:28 AM - __main__ - INFO: Nothing to do at 2024-04-23 11:55:28.184983
+2024-04-23 12:00:29 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 12:00:29 PM - __main__ - INFO: Nothing to do at 2024-04-23 12:00:29.424075
+2024-04-23 12:05:30 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 12:05:30 PM - __main__ - INFO: Nothing to do at 2024-04-23 12:05:30.604400
+2024-04-23 12:10:31 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 12:10:31 PM - __main__ - INFO: Nothing to do at 2024-04-23 12:10:31.970812
+2024-04-23 12:22:54 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 12:22:54 PM - __main__ - INFO: Nothing to do at 2024-04-23 12:22:54.786736
+2024-04-23 12:58:08 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 12:58:08 PM - __main__ - INFO: Nothing to do at 2024-04-23 12:58:08.503395
+2024-04-23 01:12:52 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 01:12:52 PM - __main__ - INFO: Nothing to do at 2024-04-23 13:12:52.809860
+2024-04-23 01:17:54 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 01:17:54 PM - __main__ - INFO: Nothing to do at 2024-04-23 13:17:54.541714
+2024-04-23 01:22:55 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 01:22:56 PM - __main__ - INFO: Buy 1 AAPL at 166.97 at 2024-04-23 13:22:56.126494
+2024-04-23 01:22:57 PM - cs_utils - INFO: BUY Order placed successfully
+2024-04-23 01:27:58 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 01:27:58 PM - __main__ - INFO: Buy 1 AAPL at 167.05 at 2024-04-23 13:27:58.738458
+2024-04-23 01:27:59 PM - cs_utils - INFO: BUY Order placed successfully
+2024-04-23 01:33:01 PM - __main__ - INFO: Current AAPL position is 0
+2024-04-23 01:33:01 PM - __main__ - INFO: Buy 1 AAPL at 167.025 at 2024-04-23 13:33:01.337561
+2024-04-23 01:33:02 PM - cs_utils - INFO: BUY Order placed successfully
